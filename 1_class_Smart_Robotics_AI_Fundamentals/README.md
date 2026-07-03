@@ -1,6 +1,21 @@
 # 🧠 Class 1: Smart Robotics & AI Fundamentals
 
-Welcome to robotics! Before we build anything big, let's learn the vocabulary every robot builder needs — and take our very first "sense" reading with a real sensor.
+Welcome to robotics! Before we build anything, let's learn the vocabulary every robot builder needs, and meet the components we'll be wiring and coding starting next class.
+
+## 🔁 Robotics Review: Remember Otto Bot?
+
+Last semester you built **Otto Bot** — a small, open-source, 3D-printed robot that walks on two legs. Before we move on to new robots, let's remember how Otto actually worked, because every piece of it reappears this semester:
+
+![Otto Bot exploded view](images/ottobot_diagram.jpg)
+
+| Otto Bot part | What it did | The same idea shows up again as... |
+|---|---|---|
+| 2 leg servos + 2 foot servos | Swiveled and tilted to make Otto walk, turn, and dance | **Actuators** — just like our motors this semester |
+| Ultrasonic sensor ("eyes") | Detected obstacles ahead so Otto could stop or turn | **Sensors** — the exact same HC-SR04 sensor we use all semester |
+| Buzzer | Played simple tunes and beeps | **Actuators** — the same buzzer we'll use in Mini Project 1 |
+| Arduino Nano | Ran the code that tied sensing and movement together | **The brain** — same board, same idea |
+
+Otto could already do something clever: walk forward, and stop or turn when its ultrasonic "eyes" saw something too close. That's the *exact* sense → think → act pattern we're going to build on all semester — we're just swapping Otto's legs for wheels, and going much deeper into *how* each part works and *why* it makes the decisions it does.
 
 ## 🤖 What makes something a "robot"?
 
@@ -49,7 +64,7 @@ We'll use this exact loop for every mini project and the main project.
 4. The sensor raises its `Echo` pin HIGH the moment it shouts, and drops it LOW the moment the echo comes back.
 5. The *time* the `Echo` pin stayed HIGH tells us how long the round trip took — and time + the speed of sound = distance!
 
-We'll do the full distance math in Class 2. For now, let's just see the raw timing in action.
+**Today's activity is hands-on, not code:** your instructor will run a live demo of the sensor on screen while the class experiments together — holding a hand close and far away, trying different materials, and predicting what will happen before testing it. We'll write our first line of sensor code next class, once we've felt how the sensor behaves.
 
 ## 💡🔊 Meet our first actuators: LED & Buzzer
 
@@ -82,65 +97,18 @@ The ceramic disc inside is "piezoelectric" — it physically bends when you put 
 
 We'll wire both of these up for real in Mini Project 1 (Class 3) — for now, just remember: **sensor sees, actuator responds.**
 
-## 🔌 How to wire it up
-
-![Circuit diagram](images/circuit_diagram.jpg)
-
-| Component pin | Connects to Arduino pin |
-|---|---|
-| HC-SR04 `VCC` | 5V |
-| HC-SR04 `GND` | GND |
-| HC-SR04 `Trig` | Pin 9 |
-| HC-SR04 `Echo` | Pin 10 |
-
-## 💻 Demo code: Activity — Ultrasonic Sensor Experiments
-
-This first demo doesn't calculate distance yet — it just proves the sensor is alive by printing the *raw echo time* to the Serial Monitor. Wave your hand closer and farther and watch the number change!
-
-```cpp
-// Class 1 Demo: Ultrasonic Sensor Experiments
-// Prints the raw echo pulse duration (in microseconds) so we can see
-// the sensor respond before we learn the distance math in Class 2.
-
-const int trigPin = 9;
-const int echoPin = 10;
-
-void setup() {
-  pinMode(trigPin, OUTPUT);
-  pinMode(echoPin, INPUT);
-  Serial.begin(9600);
-}
-
-void loop() {
-  // Send a short trigger pulse
-  digitalWrite(trigPin, LOW);
-  delayMicroseconds(2);
-  digitalWrite(trigPin, HIGH);
-  delayMicroseconds(10);
-  digitalWrite(trigPin, LOW);
-
-  // Measure how long the Echo pin stays HIGH
-  long echoTimeMicros = pulseIn(echoPin, HIGH);
-
-  Serial.print("Echo pulse length: ");
-  Serial.print(echoTimeMicros);
-  Serial.println(" microseconds");
-
-  delay(300);
-}
-```
-
-**Try it:** Open the Serial Monitor (Tools → Serial Monitor, set to 9600 baud). Put your hand close to the sensor, then move it away. Watch the number grow as your hand gets farther!
-
-## 🚀 Try it yourself!
+## 🚀 Questions to think about
 
 - What happens if you point the sensor at something soft, like a sweater? (Hint: soft materials absorb sound instead of bouncing it back.)
 - What happens if you point it at a wall at a steep angle instead of straight on?
+- If the sensor's `Echo` pin was HIGH for longer, does that mean the object is closer or farther away? Why?
+
+We'll test all of these for real, and start writing code, in **Class 2**.
 
 ## 📷 Photo & animation credits
 
-Component photos from Wikimedia Commons: [Arduino Nano](https://commons.wikimedia.org/wiki/File:Arduino_Nano.jpg) (David Mellis, CC BY 2.0), [HC-SR04 sensor](https://commons.wikimedia.org/wiki/File:HC_SR04_Ultrasonic_sensor_1480322_3_4_HDR_Enhancer.jpg) (Nevit Dilmen, CC BY-SA 3.0).
+Component photos from Wikimedia Commons: [Arduino Nano](https://commons.wikimedia.org/wiki/File:Arduino_Nano.jpg) (David Mellis, CC BY 2.0), [HC-SR04 sensor](https://commons.wikimedia.org/wiki/File:HC_SR04_Ultrasonic_sensor_1480322_3_4_HDR_Enhancer.jpg) (Nevit Dilmen, CC BY-SA 3.0), [SG90 servo motor](https://commons.wikimedia.org/wiki/File:Tower_Pro_SG90_micro_servo_motor.jpg) (Suyash Dwivedi, CC BY-SA 4.0).
 
 Working-principle animation from [YouTube: "Ultrasonic sensor working principle | How does HC-SR04 Work"](https://www.youtube.com/watch?v=vf2lW4LkmMQ), via Make a GIF — used here for educational reference.
 
-Circuit diagram created for this course (component photos as credited above).
+Otto Bot exploded-view diagram created for this course (component photos as credited above).
