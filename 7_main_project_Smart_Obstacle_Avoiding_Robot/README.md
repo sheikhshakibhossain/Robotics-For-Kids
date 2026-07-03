@@ -57,7 +57,7 @@ That "sense → decide → act" loop is the same basic pattern used in real self
 
 ## 💻 The code
 
-Open [`Main_Project_Smart_Obstacle_Avoiding_Robot.ino`](Main_Project_Smart_Obstacle_Avoiding_Robot.ino) in the Arduino IDE, or copy it from here:
+Open [`7_main_project_Smart_Obstacle_Avoiding_Robot.ino`](7_main_project_Smart_Obstacle_Avoiding_Robot.ino) in the Arduino IDE, or copy it from here:
 
 ```cpp
 // Smart Obstacle Avoiding Robot
