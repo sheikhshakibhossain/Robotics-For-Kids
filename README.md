@@ -2,6 +2,12 @@
 
 Arduino IDE sketches for the Space Innovation Camp Academy Robotics & AI Course (2nd Semester).
 
+**What:** An 8-class course (2 months, 4 hrs/class) where kids build up from a single sensor reading to a fully autonomous robot — 2 mini projects along the way, then one main project that combines everything.
+
+**Why:** Robots need to sense the world before they can safely act in it — the same "sense → think → act" loop used in real self-driving cars and Mars rovers. Kids learn this by feeling the problem first (how do I know something is too close?) before being handed the solution.
+
+**Solution:** Each class adds exactly one new building block — a sensor, an actuator, a motor, a decision loop — until Class 7's Main Project (Smart Obstacle Avoiding Robot) strings them all together into one autonomous build, tested and raced in Class 8's competition.
+
 ## Class-by-class index
 
 - [1_class_Smart_Robotics_AI_Fundamentals](1_class_Smart_Robotics_AI_Fundamentals) — sensors/actuators/AI vocab, engineering design process, first ultrasonic sensor reading
