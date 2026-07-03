@@ -1,23 +1,25 @@
 # Robotics-For-Kids
 
-Arduino IDE sketches for the Space Innovation Camp Academy Robotics & AI Course (2nd Semester).
+Welcome! This is the companion set of Arduino sketches and lessons for the **Space Innovation Camp Academy's Robotics & AI Course (2nd Semester)**.
 
-**What:** An 8-class course (2 months, 4 hrs/class) where kids build up from a single sensor reading to a fully autonomous robot — 2 mini projects along the way, then one main project that combines everything.
+## Welcome to Robotics & AI
 
-**Why:** Robots need to sense the world before they can safely act in it — the same "sense → think → act" loop used in real self-driving cars and Mars rovers. Kids learn this by feeling the problem first (how do I know something is too close?) before being handed the solution.
+Over the next 8 classes, you're going to build a robot that can sense the world around it and make its own decisions — no remote control needed. You'll start small, with a single sensor reading, and finish big: a fully autonomous robot you built, wired, and programmed yourself, ready to race in a live competition.
 
-**Solution:** Each class adds exactly one new building block — a sensor, an actuator, a motor, a decision loop — until Class 7's Main Project (Smart Obstacle Avoiding Robot) strings them all together into one autonomous build, tested and raced in Class 8's competition.
+**Why this course?** Robots — and self-driving cars, and Mars rovers — all share one idea: they can't act safely until they can sense what's around them. Before we hand you the solution to any problem, we'll ask you to sit with the problem itself first. *"How would you know something is too close, if you couldn't see it?"* That question is where Class 1 begins.
 
-## What kids get out of this course
+**How the course is built:** each class adds exactly one new skill or component — never more than you can absorb in a single 4-hour session. By Class 7, you'll combine everything you've learned into one build: the Smart Obstacle Avoiding Robot. Class 8 is where you test it, fine-tune it, and race it.
 
-- **Real hardware skills** — wiring sensors, actuators, and motor drivers; reading datasheets; debugging a circuit that doesn't work yet.
-- **Real programming skills** — Arduino/C++ fundamentals, functions, state machines, and reading sensor data instead of just following a tutorial.
-- **AI & engineering thinking** — the sense → think → act loop behind real robots and self-driving cars, plus the Ask → Imagine → Plan → Create → Test design process professionals actually use.
-- **Problem-first learning** — every concept is introduced through a real problem (e.g. "how do I know something is too close?") before the solution, so kids understand *why*, not just *how*.
-- **Confidence from finishing things** — 2 mini projects, 1 main project, and a working robot to show off, not just slides or worksheets.
-- **Portfolio-worthy outcomes** — a certificate of completion and a robot that competes in a live showcase.
+## What you'll gain
 
-## Class-by-class index
+- **Real hardware skills** — wiring sensors, actuators, and motor drivers by hand; reading datasheets; debugging a circuit that isn't working yet (this happens to every engineer, not just beginners).
+- **Real programming skills** — Arduino/C++ fundamentals, writing your own functions, and reading live sensor data instead of just copying code.
+- **Engineering & AI thinking** — the sense → think → act loop that powers real robots, and the Ask → Imagine → Plan → Create → Test process professional engineers use every day.
+- **Problem-first learning** — you'll always meet the problem before the solution, so you understand *why* something works, not just *how* to type it.
+- **The confidence of finishing what you start** — two mini projects, one main project, and a real working robot at the end. Not slides. Not worksheets. A robot you built.
+- **Something to show for it** — a certificate of completion, and a robot ready for the final showcase competition.
+
+## Course map
 
 - [1_class_Smart_Robotics_AI_Fundamentals](1_class_Smart_Robotics_AI_Fundamentals) — sensors/actuators/AI vocab, engineering design process, first ultrasonic sensor reading
 - [2_class_Understanding_Distance_Detection](2_class_Understanding_Distance_Detection) — ultrasonic sensor deep-dive, distance math, object detection principles
@@ -30,4 +32,6 @@ Arduino IDE sketches for the Space Innovation Camp Academy Robotics & AI Course 
 
 Each folder name is prefixed with its class number in the 8-class course.
 
-Project folders (`mini_project` / `main_project`) are self-contained Arduino sketches — folder name matches the `.ino` file, as required by the Arduino IDE. Class folders have no separate sketch; their demo code lives inline in the README (copy-paste into the Arduino IDE).
+## For instructors & parents
+
+Project folders (`mini_project` / `main_project`) are self-contained Arduino sketches — the folder name matches the `.ino` file, as required by the Arduino IDE. Class folders have no separate sketch; their demo code lives inline in the README, ready to copy-paste into the Arduino IDE.
