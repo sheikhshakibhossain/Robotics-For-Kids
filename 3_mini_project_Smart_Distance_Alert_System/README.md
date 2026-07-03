@@ -43,7 +43,7 @@ Ever seen a bat fly in the dark without bumping into anything? Bats "shout" soun
 
 ## 💻 The code
 
-Open [`Mini_Project_1_Smart_Distance_Alert_System.ino`](Mini_Project_1_Smart_Distance_Alert_System.ino) in the Arduino IDE, or copy it from here:
+Open [`3_mini_project_Smart_Distance_Alert_System.ino`](3_mini_project_Smart_Distance_Alert_System.ino) in the Arduino IDE, or copy it from here:
 
 ```cpp
 // Smart Distance Alert System
@@ -119,4 +119,4 @@ Finished-build inspiration photo from [Instructables: Arduino Distance Detector 
 
 Circuit diagram created for this course (component photos as credited above).
 
-> Want to know *how* the LED and buzzer actually work (electroluminescence, piezoelectric vibration)? See [Class 1](../Class_1_Smart_Robotics_AI_Fundamentals) for the component deep-dive with animations.
+> Want to know *how* the LED and buzzer actually work (electroluminescence, piezoelectric vibration)? See [Class 1](../1_class_Smart_Robotics_AI_Fundamentals) for the component deep-dive with animations.
