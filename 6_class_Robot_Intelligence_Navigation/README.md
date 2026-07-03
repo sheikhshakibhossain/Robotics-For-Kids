@@ -98,7 +98,7 @@ long readDistanceCm() {
 }
 ```
 
-**Wiring:** same HC-SR04 wiring as the Main Project (`Trig` → Pin 2, `Echo` → Pin 4) — see [Main Project circuit diagram](../Main_Project_Smart_Obstacle_Avoiding_Robot/images/circuit_diagram.jpg) if you want to wire this up on its own before combining it with motors.
+**Wiring:** same HC-SR04 wiring as the Main Project (`Trig` → Pin 2, `Echo` → Pin 4) — see [Main Project circuit diagram](../7_main_project_Smart_Obstacle_Avoiding_Robot/images/circuit_diagram.jpg) if you want to wire this up on its own before combining it with motors.
 
 | Component | Picture |
 |---|---|
