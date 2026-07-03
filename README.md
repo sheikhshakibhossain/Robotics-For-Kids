@@ -8,6 +8,15 @@ Arduino IDE sketches for the Space Innovation Camp Academy Robotics & AI Course 
 
 **Solution:** Each class adds exactly one new building block — a sensor, an actuator, a motor, a decision loop — until Class 7's Main Project (Smart Obstacle Avoiding Robot) strings them all together into one autonomous build, tested and raced in Class 8's competition.
 
+## What kids get out of this course
+
+- **Real hardware skills** — wiring sensors, actuators, and motor drivers; reading datasheets; debugging a circuit that doesn't work yet.
+- **Real programming skills** — Arduino/C++ fundamentals, functions, state machines, and reading sensor data instead of just following a tutorial.
+- **AI & engineering thinking** — the sense → think → act loop behind real robots and self-driving cars, plus the Ask → Imagine → Plan → Create → Test design process professionals actually use.
+- **Problem-first learning** — every concept is introduced through a real problem (e.g. "how do I know something is too close?") before the solution, so kids understand *why*, not just *how*.
+- **Confidence from finishing things** — 2 mini projects, 1 main project, and a working robot to show off, not just slides or worksheets.
+- **Portfolio-worthy outcomes** — a certificate of completion and a robot that competes in a live showcase.
+
 ## Class-by-class index
 
 - [1_class_Smart_Robotics_AI_Fundamentals](1_class_Smart_Robotics_AI_Fundamentals) — sensors/actuators/AI vocab, engineering design process, first ultrasonic sensor reading
