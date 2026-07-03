@@ -48,7 +48,7 @@ Mount the sensor near the top of the stick, pointing forward, so it "looks" wher
 
 ## 💻 The code
 
-Open [`Mini_Project_2_Smart_Blind_Stick.ino`](Mini_Project_2_Smart_Blind_Stick.ino) in the Arduino IDE, or copy it from here:
+Open [`5_mini_project_Smart_Blind_Stick.ino`](5_mini_project_Smart_Blind_Stick.ino) in the Arduino IDE, or copy it from here:
 
 ```cpp
 // Smart Blind Stick
@@ -123,4 +123,4 @@ Finished-build inspiration photo from [CircuitDigest: How to Build a Smart Blind
 
 Circuit diagram created for this course (component photos as credited above).
 
-> Want to know *how* the buzzer actually works (piezoelectric vibration)? See [Class 1](../Class_1_Smart_Robotics_AI_Fundamentals) for the component deep-dive with animations.
+> Want to know *how* the buzzer actually works (piezoelectric vibration)? See [Class 1](../1_class_Smart_Robotics_AI_Fundamentals) for the component deep-dive with animations.
