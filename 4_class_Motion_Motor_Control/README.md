@@ -132,6 +132,178 @@ void stopMotors() {
 }
 ```
 
+
+## 🚙 🎮 2 wheel basic Car Control
+```cpp
+// Serial Controlled L298N Robot
+// Arduino Nano
+
+const int ENA = 5;
+const int IN1 = 6;
+const int IN2 = 7;
+const int IN3 = 8;
+const int IN4 = 9;
+const int ENB = 10;
+
+int speedValue = 200;
+
+void setup() {
+  pinMode(ENA, OUTPUT);
+  pinMode(IN1, OUTPUT);
+  pinMode(IN2, OUTPUT);
+  pinMode(IN3, OUTPUT);
+  pinMode(IN4, OUTPUT);
+  pinMode(ENB, OUTPUT);
+
+  Serial.begin(9600);
+
+  stopMotors();
+  printHelp();
+}
+
+void loop() {
+
+  if (Serial.available()) {
+
+    char cmd = tolower(Serial.read());
+
+    switch (cmd) {
+
+      case 'w':
+        forward();
+        Serial.println("Forward");
+        break;
+
+      case 's':
+        backward();
+        Serial.println("Backward");
+        break;
+
+      case 'a':
+        left();
+        Serial.println("Left");
+        break;
+
+      case 'd':
+        right();
+        Serial.println("Right");
+        break;
+
+      case 'x':
+        stopMotors();
+        Serial.println("Stop");
+        break;
+
+      case '+':
+        speedValue += 10;
+        if (speedValue > 255)
+          speedValue = 255;
+
+        applySpeed();
+
+        Serial.print("Speed = ");
+        Serial.println(speedValue);
+        break;
+
+      case '-':
+        speedValue -= 10;
+        if (speedValue < 0)
+          speedValue = 0;
+
+        applySpeed();
+
+        Serial.print("Speed = ");
+        Serial.println(speedValue);
+        break;
+
+      case 'h':
+        printHelp();
+        break;
+    }
+  }
+
+  // Show help every 10 seconds
+  static unsigned long lastHelp = 0;
+
+  if (millis() - lastHelp > 10000) {
+    printHelp();
+    lastHelp = millis();
+  }
+}
+
+void applySpeed() {
+  analogWrite(ENA, speedValue);
+  analogWrite(ENB, speedValue);
+}
+
+void forward() {
+  digitalWrite(IN1, HIGH);
+  digitalWrite(IN2, LOW);
+
+  digitalWrite(IN3, HIGH);
+  digitalWrite(IN4, LOW);
+
+  applySpeed();
+}
+
+void backward() {
+  digitalWrite(IN1, LOW);
+  digitalWrite(IN2, HIGH);
+
+  digitalWrite(IN3, LOW);
+  digitalWrite(IN4, HIGH);
+
+  applySpeed();
+}
+
+void left() {
+  // Left motor backward
+  digitalWrite(IN1, LOW);
+  digitalWrite(IN2, HIGH);
+
+  // Right motor forward
+  digitalWrite(IN3, HIGH);
+  digitalWrite(IN4, LOW);
+
+  applySpeed();
+}
+
+void right() {
+  // Left motor forward
+  digitalWrite(IN1, HIGH);
+  digitalWrite(IN2, LOW);
+
+  // Right motor backward
+  digitalWrite(IN3, LOW);
+  digitalWrite(IN4, HIGH);
+
+  applySpeed();
+}
+
+void stopMotors() {
+  analogWrite(ENA, 0);
+  analogWrite(ENB, 0);
+}
+
+void printHelp() {
+
+  Serial.println();
+  Serial.println("===== L298N Motor Control =====");
+  Serial.println("w : Forward");
+  Serial.println("s : Backward");
+  Serial.println("a : Left");
+  Serial.println("d : Right");
+  Serial.println("x : Stop");
+  Serial.println("+ : Increase Speed");
+  Serial.println("- : Decrease Speed");
+  Serial.println("h : Show Help");
+  Serial.print("Current Speed: ");
+  Serial.println(speedValue);
+  Serial.println("===============================");
+  Serial.println();
+}
+```
+
 ## 🚀 Try it yourself!
 
 - Change the ramp-up loop's `speed += 5` to `speed += 1` — notice it takes longer to reach full speed.
